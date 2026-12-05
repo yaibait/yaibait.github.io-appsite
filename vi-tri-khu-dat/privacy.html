@@ -59,9 +59,9 @@
       </div>
       <h1>Chính Sách Bảo Mật</h1>
       <div class="legal-meta">
-        <span>Phiên bản: 2.0</span>
+        <span>Phiên bản: 2.1</span>
         <span>•</span>
-        <span>Có hiệu lực từ: Tháng 11/2026</span>
+        <span>Có hiệu lực từ: Tháng 12/2026</span>
         <span>•</span>
         <span>Đơn vị phát triển: Binhmmo Team</span>
       </div>
@@ -81,11 +81,12 @@
             <li><a href="#permissions">3. Quyền truy cập thiết bị</a></li>
             <li><a href="#storage">4. Lưu trữ dữ liệu trên thiết bị</a></li>
             <li><a href="#third-party-ads">5. Dịch vụ bên thứ ba & Quảng cáo</a></li>
-            <li><a href="#security">6. Biện pháp an toàn dữ liệu</a></li>
-            <li><a href="#children">7. Quyền riêng tư của trẻ em</a></li>
-            <li><a href="#user-rights">8. Quyền kiểm soát của người dùng</a></li>
-            <li><a href="#changes">9. Thay đổi chính sách</a></li>
-            <li><a href="#contact">10. Liên hệ bộ phận bảo mật</a></li>
+            <li><a href="#purchases">6. Mua hàng trong ứng dụng (Pro)</a></li>
+            <li><a href="#security">7. Biện pháp an toàn dữ liệu</a></li>
+            <li><a href="#children">8. Quyền riêng tư của trẻ em</a></li>
+            <li><a href="#user-rights">9. Quyền kiểm soát của người dùng</a></li>
+            <li><a href="#changes">10. Thay đổi chính sách</a></li>
+            <li><a href="#contact">11. Liên hệ bộ phận bảo mật</a></li>
           </ul>
         </aside>
 
@@ -113,6 +114,7 @@
             <li><strong>Không thu thập dữ liệu định danh cá nhân:</strong> Chúng tôi không yêu cầu bạn tạo tài khoản, không thu thập Họ và tên, Số Căn cước công dân (CCCD), Số điện thoại, Địa chỉ email hay Thông tin tài khoản ngân hàng.</li>
             <li><strong>Không thu thập nội dung sổ đỏ:</strong> Ứng dụng không thu thập tên chủ sở hữu, số phát hành sổ, nguồn gốc sử dụng hay giá trị lô đất.</li>
             <li><strong>Không tải ảnh sổ đỏ lên Internet:</strong> Ảnh chụp hoặc ảnh chọn từ thư viện chỉ được nạp tạm thời vào bộ nhớ RAM của máy để thuật toán nhận diện chữ số, không gửi đi đâu.</li>
+            <li><strong>Không thu thập thông tin thanh toán:</strong> Khi bạn mua gói Vị Trí Khu Đất Pro, toàn bộ thanh toán được Apple xử lý. Chúng tôi không nhận, không xem và không lưu trữ số thẻ, thông tin ngân hàng, Apple ID hay địa chỉ thanh toán của bạn.</li>
           </ul>
 
           <!-- Section 3 -->
@@ -147,6 +149,8 @@
             <li>Cấu hình Tỉnh/Thành phố mặc định và kinh tuyến trục ưa thích;</li>
             <li>Tuỳ chọn ứng dụng bản đồ chỉ đường (Google Maps hoặc Apple Maps);</li>
             <li>Số chữ số thập phân toạ độ (2 chữ số hoặc 3 chữ số);</li>
+            <li>Trạng thái đã nâng cấp gói Vị Trí Khu Đất Pro (chỉ là một giá trị bật/tắt, được đồng bộ lại với Apple mỗi khi mở ứng dụng);</li>
+            <li>Bộ đếm số lượt bấm tra cứu vị trí quy hoạch, dùng để xác định các lượt miễn phí không hiển thị quảng cáo toàn màn hình;</li>
           </ul>
           <p>
             đều được lưu trữ cục bộ trong phân vùng an toàn của ứng dụng (Sandbox UserDefaults / AppStorage trên hệ điều hành iOS).
@@ -172,36 +176,69 @@
           <p>
             Ứng dụng sử dụng Google User Messaging Platform (UMP) tuân thủ đầy đủ các tiêu chuẩn bảo vệ quyền riêng tư quốc tế (GDPR tại Châu Âu và ATT của Apple), cho phép người dùng lựa chọn đồng thuận hoặc từ chối quảng cáo cá nhân hoá.
           </p>
+          <p>
+            <strong>Lưu ý cho người dùng Pro:</strong> Khi bạn đã nâng cấp Vị Trí Khu Đất Pro, ứng dụng sẽ ngừng yêu cầu và hiển thị quảng cáo từ Google AdMob, nhờ đó giảm thiểu dữ liệu kỹ thuật được gửi đến mạng quảng cáo.
+          </p>
 
-          <!-- Section 6 -->
-          <h2 id="security">6. Biện Pháp An Toàn & Bảo Mật Dữ Liệu</h2>
+          <!-- Section 6 - IN-APP PURCHASE -->
+          <h2 id="purchases">6. Mua Hàng Trong Ứng Dụng & Dữ Liệu Giao Dịch</h2>
+          <p>
+            Ứng dụng cung cấp gói nâng cấp tuỳ chọn <strong>Vị Trí Khu Đất Pro</strong> (mã sản phẩm: <code>vi_tri_khu_dat_pro</code>) thông qua hệ thống Mua hàng trong ứng dụng (In-App Purchase) của Apple, sử dụng framework <strong>Apple StoreKit</strong>.
+          </p>
+
+          <h3>A. Ai xử lý thanh toán?</h3>
+          <p>
+            • Toàn bộ quá trình thanh toán, xác thực danh tính (Face ID/Touch ID/mật khẩu Apple ID) và xuất hoá đơn được thực hiện bởi <strong>Apple</strong>.<br>
+            • Thông tin thanh toán của bạn được quản lý theo <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Chính sách Quyền riêng tư của Apple</a>. Chúng tôi không có quyền truy cập vào các dữ liệu này.
+          </p>
+
+          <h3>B. Ứng dụng nhận được những gì?</h3>
+          <p>
+            • Sau khi giao dịch hoàn tất, ứng dụng chỉ nhận được <strong>thông tin giao dịch đã được Apple ký xác thực</strong> (mã sản phẩm, mã giao dịch, trạng thái hiệu lực/hoàn tiền) để xác định bạn có quyền sử dụng gói Pro hay không.<br>
+            • Việc xác thực được thực hiện <strong>trực tiếp trên thiết bị</strong> thông qua StoreKit. Chúng tôi <strong>không</strong> gửi thông tin giao dịch về bất kỳ máy chủ riêng nào và không liên kết giao dịch với danh tính cá nhân của bạn.<br>
+            • Ứng dụng chỉ lưu một giá trị bật/tắt "đã nâng cấp Pro" trong bộ nhớ cục bộ để tắt quảng cáo ngay khi mở ứng dụng; giá trị này luôn được đối chiếu lại với Apple.
+          </p>
+
+          <h3>C. Khôi phục giao dịch mua</h3>
+          <p>
+            Khi bạn bấm <strong>"Khôi phục giao dịch mua"</strong>, ứng dụng yêu cầu Apple đồng bộ lại lịch sử mua hàng gắn với Apple ID đang đăng nhập trên thiết bị. Quá trình này do Apple thực hiện và có thể yêu cầu bạn xác thực Apple ID; chúng tôi không nhận được mật khẩu hay thông tin tài khoản của bạn.
+          </p>
+
+          <h3>D. Hoàn tiền & Quản lý gói</h3>
+          <p>
+            Yêu cầu hoàn tiền và quản lý/huỷ gói (nếu là thuê bao) được thực hiện trực tiếp với Apple tại <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener">reportaproblem.apple.com</a> hoặc trong <em>Cài đặt › [Tên của bạn] › Đăng ký</em>. Xem thêm Điều 7 tại <a href="terms.html#purchases">Điều Khoản Sử Dụng</a>.
+          </p>
+
+          <!-- Section 7 -->
+          <h2 id="security">7. Biện Pháp An Toàn & Bảo Mật Dữ Liệu</h2>
           <p>
             Do mô hình kiến trúc của ứng dụng không phụ thuộc vào hệ thống cơ sở dữ liệu đám mây trung tâm để lưu trữ hồ sơ đất đai, nguy cơ rò rỉ dữ liệu qua mạng internet đối với tài sản của người dùng được giảm thiểu triệt để. Dữ liệu trong thiết bị được bảo vệ bởi lớp bảo mật phần cứng chuyên sâu của Apple (Secure Enclave và App Sandbox của iOS/iPadOS).
           </p>
 
-          <!-- Section 7 -->
-          <h2 id="children">7. Quyền Riêng Tư Của Trẻ Em</h2>
+          <!-- Section 8 -->
+          <h2 id="children">8. Quyền Riêng Tư Của Trẻ Em</h2>
           <p>
             Ứng dụng Vị Trí Lô Đất là công cụ đo đạc địa chính và tiện ích bản đồ chuyên nghiệp, không hướng đến đối tượng trẻ em dưới 13 tuổi. Chúng tôi không cố ý thu thập bất kỳ dữ liệu cá nhân nào từ trẻ em. Nếu bạn là phụ huynh hoặc người giám hộ và phát hiện con em mình đã cung cấp dữ liệu không phù hợp, xin vui lòng liên hệ với chúng tôi để được hỗ trợ xoá bỏ ngay lập tức.
           </p>
 
-          <!-- Section 8 -->
-          <h2 id="user-rights">8. Quyền Của Người Dùng Đối Với Dữ Liệu</h2>
+          <!-- Section 9 -->
+          <h2 id="user-rights">9. Quyền Của Người Dùng Đối Với Dữ Liệu</h2>
           <p>Bạn luôn có đầy đủ các quyền sau:</p>
           <ul>
             <li><strong>Quyền xem và tra cứu:</strong> Xem toàn bộ danh sách thửa đất và toạ độ đã lưu trong mục Lịch sử.</li>
             <li><strong>Quyền xoá dữ liệu:</strong> Xoá từng thửa đất đơn lẻ hoặc xoá toàn bộ lịch sử chỉ với một thao tác xác nhận trong Cài đặt.</li>
             <li><strong>Quyền thu hồi quyền truy cập:</strong> Bật hoặc tắt quyền Camera, Ảnh hoặc Vị trí bất kỳ lúc nào trong ứng dụng <em>Cài đặt của iPhone/iPad &gt; Vị Trí Lô Đất</em>.</li>
+            <li><strong>Quyền quản lý giao dịch mua:</strong> Xem lịch sử mua, yêu cầu hoàn tiền hoặc huỷ gia hạn (nếu có) trực tiếp qua tài khoản Apple ID; khôi phục gói Pro bất kỳ lúc nào bằng nút "Khôi phục giao dịch mua" trong ứng dụng.</li>
           </ul>
 
-          <!-- Section 9 -->
-          <h2 id="changes">9. Thay Đổi Chính Sách Bảo Mật</h2>
+          <!-- Section 10 -->
+          <h2 id="changes">10. Thay Đổi Chính Sách Bảo Mật</h2>
           <p>
             Chúng tôi có thể cập nhật Chính Sách Bảo Mật này khi phát hành các bản nâng cấp tính năng mới hoặc để đáp ứng các quy định bảo mật mới nhất từ Apple và pháp luật Việt Nam. Bất kỳ thay đổi nào cũng sẽ được đăng tải công khai trên trang web này cùng với ngày cập nhật mới nhất.
           </p>
 
-          <!-- Section 10 -->
-          <h2 id="contact">10. Thông Tin Đơn Vị Phụ Trách & Liên Hệ</h2>
+          <!-- Section 11 -->
+          <h2 id="contact">11. Thông Tin Đơn Vị Phụ Trách & Liên Hệ</h2>
           <p>
             Nếu bạn có bất kỳ câu hỏi, yêu cầu hoặc thắc mắc nào liên quan đến Chính Sách Bảo Mật và cách dữ liệu của bạn được bảo vệ, xin vui lòng liên hệ với Đội ngũ phụ trách quyền riêng tư của chúng tôi:
           </p>
