@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — RedShare</title>
+  <meta name="description" content="Privacy Policy for RedShare - Wi-Fi File Transfer, QR &amp; WebDAV on Windows." />
+  <link rel="icon" type="image/png" href="images/app_icon.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="images/app_icon.png" alt="RedShare icon" />
+        <span>
+          RedShare
+          <small>Wi-Fi File Transfer, QR &amp; WebDAV</small>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="index.html#features">Features</a>
+        <a href="index.html#pricing">Pricing</a>
+        <a class="active" href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="legal-hero">
+    <div class="container">
+      <h1>Privacy Policy</h1>
+      <p>RedShare — Wi-Fi File Transfer, QR &amp; WebDAV • Effective Date: December 8, 2026</p>
+    </div>
+  </section>
+
+  <main class="container">
+    <article class="legal-content">
+      <div class="notice-box">
+        <strong>Privacy Summary:</strong> RedShare is a local-first Windows desktop application. We do <strong>not</strong> collect, track, sell, or upload your personal files, passwords, contacts, or browsing activity to any developer server.
+      </div>
+
+      <h2>1. Who We Are</h2>
+      <p>
+        This Privacy Policy describes how <strong>Dinh Binh</strong> ("we", "our", or "the Publisher") handles information in connection with the Windows desktop application <strong>RedShare — Wi-Fi File Transfer, QR &amp; WebDAV</strong> ("RedShare" or "the App").
+      </p>
+      <p>
+        If you have any questions regarding privacy, please contact us at <a href="mailto:support@binhmmo.com">support@binhmmo.com</a>.
+      </p>
+
+      <h2>2. Information We Do Not Collect</h2>
+      <p>RedShare operates directly on your Windows PC over your local network. By design, we do <strong>not</strong> collect or transmit to our servers:</p>
+      <ul>
+        <li>Files, folders, photos, videos, or documents you share or receive.</li>
+        <li>Usernames, passwords, TOTP 2FA secrets, SSH host keys, or TLS certificates generated locally in the App.</li>
+        <li>Analytics, crash telemetry, advertising identifiers, or behavioral tracking data.</li>
+        <li>Your local IP addresses, connected client lists, or local audit logs.</li>
+      </ul>
+
+      <h2>3. Local Data Stored on Your Device</h2>
+      <p>
+        To provide its core functionality, RedShare saves configuration files locally on your Windows PC (inside your Windows user application data folder), including:
+      </p>
+      <ul>
+        <li>Server profiles, protocol ports, shared folder paths, theme, and language preferences.</li>
+        <li>Hashed user account credentials (PBKDF2-HMAC-SHA256 / WebDAV Digest HA1) and self-signed TLS/SSH keys.</li>
+        <li>Local security lockouts (<code>lockouts.json</code>), transfer logs, and audit trails (JSONL/CSV) that you can inspect, export, or delete at any time.</li>
+        <li>Local license and 7-day trial status cache.</li>
+      </ul>
+      <p>All of this data stays exclusively on your computer and is never sent to us.</p>
+
+      <h2>4. Network &amp; Windows Permissions</h2>
+      <p>RedShare requests only the Windows capabilities required for local file sharing and optional tunneling:</p>
+      <ul>
+        <li><strong>Local Network (<code>privateNetworkClientServer</code> / <code>internetClientServer</code>):</strong> Used to listen for WebDAV, FTP, FTPS, and SFTP connections from devices on your Wi-Fi/LAN.</li>
+        <li><strong>Internet Access (<code>internetClient</code>):</strong> Used only when you explicitly enable optional features such as Cloudflare HTTPS Tunnel, custom Webhooks you configure, or Microsoft Store license verification.</li>
+        <li><strong>File System Access (<code>runFullTrust</code>):</strong> Used solely to serve and receive files within the specific folder(s) you manually select.</li>
+      </ul>
+
+      <h2>5. Optional Third-Party Services</h2>
+      <p>RedShare interacts with external services <strong>only</strong> in the following cases:</p>
+      <ul>
+        <li>
+          <strong>Microsoft Store In-App Purchases:</strong> If you choose to purchase <em>RedShare Pro</em> or restore an existing purchase, the transaction and license verification are processed directly by Microsoft Corporation through Windows Store APIs (<code>Windows.Services.Store.StoreContext</code>). We never receive or store your credit card or billing details. Please review the <a href="https://privacy.microsoft.com/privacystatement" target="_blank" rel="noopener noreferrer">Microsoft Privacy Statement</a>.
+        </li>
+        <li>
+          <strong>Optional Cloudflare Tunnel (<code>cloudflared</code>):</strong> Internet sharing via Cloudflare HTTPS Tunnel is <strong>OFF by default</strong>. If you manually turn it ON, RedShare downloads the official <code>cloudflared</code> binary from GitHub/Cloudflare and establishes an encrypted tunnel through Cloudflare's network so remote devices can reach your selected folder. Traffic passing through an active tunnel is subject to the <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener noreferrer">Cloudflare Privacy Policy</a>.
+        </li>
+        <li>
+          <strong>User-Configured Webhooks:</strong> In Advanced Mode, if you explicitly enter a custom Webhook URL, RedShare sends event notifications only to the endpoint you configured.
+        </li>
+      </ul>
+
+      <h2>6. Support Communications</h2>
+      <p>
+        If you email us at <a href="mailto:support@binhmmo.com">support@binhmmo.com</a>, we will use your email address and message solely to respond to your inquiry and provide technical support. We do not share support emails with third parties for marketing purposes.
+      </p>
+
+      <h2>7. Children's Privacy</h2>
+      <p>
+        RedShare does not knowingly collect personal information from children under 13 (or the applicable age of digital consent in your jurisdiction). Because the App collects no personal data, no children's personal data is stored or processed by us.
+      </p>
+
+      <h2>8. Changes to This Privacy Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time to reflect app updates or legal requirements. Any changes will be posted on this page with an updated effective date.
+      </p>
+
+      <h2>9. Contact Us</h2>
+      <p>
+        <strong>Publisher:</strong> Dinh Binh<br />
+        <strong>Email:</strong> <a href="mailto:support@binhmmo.com">support@binhmmo.com</a><br />
+        <strong>Application:</strong> RedShare — Wi-Fi File Transfer, QR &amp; WebDAV
+      </p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>RedShare — Wi-Fi File Transfer, QR &amp; WebDAV</strong><br />
+        <span>Published by Dinh Binh • Support: <a href="mailto:support@binhmmo.com" style="color:#fca5a5;">support@binhmmo.com</a></span>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Use</a>
+        <a href="mailto:support@binhmmo.com">Support</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
